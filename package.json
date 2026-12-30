@@ -1,0 +1,28 @@
+{
+  "name": "anti-rightist-1957-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "《中国反右运动：1957—1959 历史深度研究馆》纯前端离线历史研究 PWA",
+  "scripts": {
+    "dev": "vite --host",
+    "typecheck": "tsc --noEmit",
+    "verify:history": "node scripts/verify-history.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host --port 4173",
+    "test:acceptance": "node --test tests/acceptance/smoke.test.mjs",
+    "check": "npm run typecheck && npm run verify:history && npm run build && npm run test:acceptance"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
